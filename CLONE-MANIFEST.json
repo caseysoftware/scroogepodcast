@@ -1,0 +1,396 @@
+{
+  "dest": "/Users/dangercasey/workspace/scroogepodcast",
+  "downloaded": 425,
+  "missing": [
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2024/12/Scrooge-Family-Activity-Pack-pdf.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2024/12/Scrooge-Family-Activity-Pack-pdf.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/includes/builder/frontend-builder/assets/vendors",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/includes/builder/frontend-builder/assets/vendors/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://fonts.gstatic.com",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/_ext/fonts.gstatic.com/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/includes/builder/images",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/includes/builder/images/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2023/10/podcast-03.png",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2023/10/podcast-03.png",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/images",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/images/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2023/10/Scrooge-A-Christmas-Carol-Podcast-Art-1080-480x480.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2023/10/Scrooge-A-Christmas-Carol-Podcast-Art-1080-480x480.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2023/10/Scrooge-A-Christmas-Carol-Podcast-Art-1080-980x980.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2023/10/Scrooge-A-Christmas-Carol-Podcast-Art-1080-980x980.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/' + file + '",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/' + file + '/index.html",
+      "status": "missing",
+      "error": "failed https://web.archive.org/web/2024id_/https://scroogepodcast.com/' + file + ': URL can't contain control characters. \"/web/2024id_/https://scroogepodcast.com/' + file + '\" (found at least ' ')"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2023/10/podcast-01.png",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2023/10/podcast-01.png",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.ttf",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.ttf",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/global/et-divi-customizer-global.min.css?ver=1735941427",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/global/et-divi-customizer-global.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.svg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.svg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/39-2/' + file + '",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/39-2/' + file + '/index.html",
+      "status": "missing",
+      "error": "failed https://web.archive.org/web/2024id_/https://scroogepodcast.com/39-2/' + file + ': URL can't contain control characters. \"/web/2024id_/https://scroogepodcast.com/39-2/' + file + '\" (found at least ' ')"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-comments-post.php?wpe-comment-post=scroogepodcast",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-comments-post.php",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.woff",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.woff",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.eot?",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.eot",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.eot",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/base/modules.eot",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/js/comment-reply.min.js?ver=6.7.1",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/js/comment-reply.min.js",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/2023/10/11/hello-world/feed/",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/2023/10/11/hello-world/feed/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/100/et-divi-dynamic-tb-83-tb-74-100-late.css",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/100/et-divi-dynamic-tb-83-tb-74-100-late.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/css/dist/block-library/style.min.css?ver=6.7.1",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/css/dist/block-library/style.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/100/et-divi-dynamic-tb-83-tb-74-100-late.css?ver=1733446912",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/100/et-divi-dynamic-tb-83-tb-74-100-late.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/global/et-divi-customizer-global.min.css?ver=1733345858",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/global/et-divi-customizer-global.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/css/dist/block-library/style.min.css?ver=6.6.1",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/css/dist/block-library/style.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/category/uncategorized/feed/",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/category/uncategorized/feed/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/83/et-core-unified-cpt-83.min.css?ver=1733455832",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/83/et-core-unified-cpt-83.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/74/et-core-unified-cpt-deferred-74.min.css?ver=1733345858",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/74/et-core-unified-cpt-deferred-74.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/83/et-core-unified-cpt-deferred-83.min.css?ver=1733345858",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/83/et-core-unified-cpt-deferred-83.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/109/et-core-unified-tb-83-tb-74-deferred-109.min.css?ver=1733345837",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/109/et-core-unified-tb-83-tb-74-deferred-109.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/280/et-core-unified-tb-83-tb-74-deferred-280.min.css?ver=1733350721",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/280/et-core-unified-tb-83-tb-74-deferred-280.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/109/et-divi-dynamic-tb-83-tb-74-109-late.css",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/109/et-divi-dynamic-tb-83-tb-74-109-late.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/author/scroogepodcast/feed/",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/author/scroogepodcast/feed/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/109/et-divi-dynamic-tb-83-tb-74-109.css?ver=1733345837",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/109/et-divi-dynamic-tb-83-tb-74-109.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/109/et-divi-dynamic-tb-83-tb-74-109-late.css?ver=1733345837",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/109/et-divi-dynamic-tb-83-tb-74-109-late.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/74/et-core-unified-cpt-deferred-74.min.css?ver=1728161529",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/74/et-core-unified-cpt-deferred-74.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/global/et-divi-customizer-global.min.css?ver=1728161529",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/global/et-divi-customizer-global.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/salvattore.js?ver=4.24.2",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/salvattore.js",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.svg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.svg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=6.7.1",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/js/mediaelement/mediaelement-migrate.min.js",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2023/10/0-bde10b5e-76cd-4c5a-a2b7-83aa6b9cb52c-512x512.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2023/10/0-bde10b5e-76cd-4c5a-a2b7-83aa6b9cb52c-512x512.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/js/mediaelement/mediaelement-and-player.min.js",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.woff",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.woff",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=6.7.1",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/js/mediaelement/wp-mediaelement.min.js",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/cast-bios/' + file + '",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/cast-bios/' + file + '/index.html",
+      "status": "missing",
+      "error": "failed https://web.archive.org/web/2024id_/https://scroogepodcast.com/cast-bios/' + file + ': URL can't contain control characters. \"/web/2024id_/https://scroogepodcast.com/cast-bios/' + file + '\" (found at least ' ')"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot?",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/employee-contest/' + file + '",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/employee-contest/' + file + '/index.html",
+      "status": "missing",
+      "error": "failed https://web.archive.org/web/2024id_/https://scroogepodcast.com/employee-contest/' + file + ': URL can't contain control characters. \"/web/2024id_/https://scroogepodcast.com/employee-contest/' + file + '\" (found at least ' ')"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2023/10/2-130f06ef-11a5-45d5-b1b9-5253b4af590d-512x512.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2023/10/2-130f06ef-11a5-45d5-b1b9-5253b4af590d-512x512.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/easypiechart.js?ver=4.24.2",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/easypiechart.js",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/js/mediaelement/wp-mediaelement.min.css?ver=6.7.1",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/js/mediaelement/wp-mediaelement.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/16/et-divi-dynamic-tb-83-tb-74-16.css?ver=1736565094",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/16/et-divi-dynamic-tb-83-tb-74-16.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css?ver=4.2.17",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/16/et-core-unified-tb-83-tb-74-deferred-16.min.css?ver=1736565095",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/16/et-core-unified-tb-83-tb-74-deferred-16.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc-480x270.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc-480x270.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc-980x551.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc-980x551.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/utm-test/blob",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/utm-test/blob/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/plugins/popups-for-divi/scripts/'+b.theId()+'",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/plugins/popups-for-divi/scripts/'+b.theId()+'",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc-1280x720.jpg",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc-1280x720.jpg",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/themes/Divi/js/[^",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/themes/Divi/js/[^/index.html",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    },
+    {
+      "url": "https://scroogepodcast.com/wp-content/et-cache/global/et-divi-customizer-global.min.css?ver=1741879097",
+      "path": "/Users/dangercasey/workspace/scroogepodcast/wp-content/et-cache/global/et-divi-customizer-global.min.css",
+      "status": "missing",
+      "error": "HTTP Error 404: NOT FOUND"
+    }
+  ],
+  "rewritten": 21,
+  "files": 369,
+  "recovered_after_clone": [
+    {
+      "path": "wp-content/uploads/2024/12/Scrooge-Family-Activity-Pack-pdf.jpg",
+      "note": "Wayback returned 404 during clone; copied from the earlier 2024 restore"
+    }
+  ],
+  "notes": [
+    "favicon.ico is empty because archived origin responses had content-length 0",
+    "Episode page image wp-content/uploads/2024/11/83722a-436-74f0-46a6-5478a5313d8_f1567238-64d7-4162-ad73-e964446ce2cc.jpg was not present in Wayback CDX"
+  ]
+}
